@@ -1,1 +1,9 @@
-Welcome to the CSC1007 Operating Systems Coursework wiki!
+# **Welcome to the CSC1007 Operating Systems Coursework wiki!**
+
+This Project is in C Programming.
+
+**PROGRESS:**
+
+**19 - 20 February 2022**
+Start work on Least Recently Used Page Replacement Algorithm for Page Replacement Application
+Created LinkedList for usage in Page Replacement Algorithm for better structure.
